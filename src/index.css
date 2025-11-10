@@ -1,0 +1,155 @@
+/* -------------------------------------
+   Global Base Styles – IFMS Portal
+   File: src/assets/styles/index.css
+---------------------------------------- */
+
+/* Font & Base Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #EFEBE0;
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root Loader Placeholder (for fallback) */
+#root:empty::before {
+  content: "Loading BSEB Portal...";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+
+/* Scrollbar Styling – Clean UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #adb5bd;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #6c757d;
+}
+
+/* Firefox Scrollbar */
+body {
+  scrollbar-width: thin;
+  scrollbar-color: #adb5bd #f1f1f1;
+}
+
+/* Text Selection */
+::selection {
+  background: #0d6efd;
+  color: #ffffff;
+}
+
+/* Utility Backgrounds */
+.bg-light-success {
+  background-color: #e6f4ea;
+}
+.bg-light-warning {
+  background-color: #fff3cd;
+}
+.bg-light-primary {
+  background-color: #e7f1ff;
+}
+
+/* Text Utility */
+.text-muted {
+  color: #6c757d !important;
+}
+.text-small {
+  font-size: 0.85rem !important;
+}
+.text-xs {
+  font-size: 0.75rem !important;
+}
+
+/* Section Headings */
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #333;
+}
+
+/* Button Reset & Layout Helpers */
+button:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* Smooth Transitions (global) */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Responsive Container */
+.container-fluid {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* Card Cleanup (Bootstrap override if needed) */
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+/* Alerts and Status Pills */
+.badge-status {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.badge-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+.badge-warning {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.badge-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+.badge-primary {
+  background-color: #e7f1ff;
+  color: #004085;
+}
+
+/* Scroll to Top Button (optional floating button) */
+.scroll-to-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 36px;
+  height: 36px;
+  background-color: #496185;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+.scroll-to-top:hover {
+  background-color: #303d50;
+}

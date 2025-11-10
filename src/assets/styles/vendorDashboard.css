@@ -1,0 +1,85 @@
+/* ==== Vendor Dashboard Styling ==== */
+
+.vendor-dashboard {
+  padding: 1rem;
+  background-color: #f4f6f9; /* light neutral background */
+}
+
+.vendor-dashboard h4 {
+  font-weight: 700;
+  color: #0d6efd; /* Bootstrap primary */
+}
+
+/* ==== Stat Cards ==== */
+.dashboard-card {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card h6 {
+  font-size: 0.95rem;
+  color: #6c757d;
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.3px;
+}
+
+.dashboard-card h4 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ==== Table Styling ==== */
+.transaction-table {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.transaction-table th {
+  background-color: #f1f3f5;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: center;
+  vertical-align: middle;
+  color: #495057;
+}
+
+.transaction-table td {
+  font-size: 0.9rem;
+  text-align: center;
+  vertical-align: middle;
+  color: #343a40;
+}
+
+/* ==== Buttons ==== */
+.btn-outline-primary {
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.35rem 1rem;
+}
+
+/* ==== Responsive Adjustments ==== */
+@media (max-width: 768px) {
+  .dashboard-card h4 {
+    font-size: 1.3rem;
+  }
+
+  .dashboard-card h6 {
+    font-size: 0.85rem;
+  }
+
+  .transaction-table th,
+  .transaction-table td {
+    font-size: 0.8rem;
+    padding: 0.5rem;
+  }
+}

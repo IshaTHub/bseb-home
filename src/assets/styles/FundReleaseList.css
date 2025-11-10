@@ -1,0 +1,14 @@
+.fund-release-list h4 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.4em 0.6em;
+}

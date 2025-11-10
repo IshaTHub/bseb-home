@@ -1,0 +1,85 @@
+/* PublicHeader.css */
+
+/* Typography */
+header {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Core Navbar Styling */
+header .navbar {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.3s ease-in-out;
+  border-bottom: 1px solid #dee2e6;
+  z-index: 1050;
+  min-height: 64px;
+}
+
+/* Logo */
+header .navbar img {
+  height: 44px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.1));
+}
+
+/* Branding Text */
+.navbar-brand span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #212529;
+  line-height: 1.2;
+}
+
+.navbar-brand small {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+/* Prevent Text Wrapping */
+.navbar-brand span,
+.navbar-brand small {
+  display: block;
+  white-space: nowrap;
+}
+
+/* Responsive Font Size */
+@media (max-width: 767.98px) {
+  .navbar-brand span {
+    font-size: 1rem;
+  }
+
+  .navbar-brand small {
+    font-size: 0.75rem;
+  }
+}
+
+/* Button Style Override */
+.navbar .btn {
+  font-weight: 500;
+  padding: 0.4rem 1.25rem;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 123, 255, 0.15);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  header .navbar {
+    background-color:#330101 !important;
+    border-bottom: 1px solid #333 !important;
+  }
+
+  .navbar-brand span {
+    color: #f1f1f1 !important;
+  }
+
+  .navbar-brand small {
+    color: #cccccc !important;
+  }
+
+  .navbar .btn {
+    background-color: #0d6efd;
+    color: #fff;
+    border: none;
+  }
+}

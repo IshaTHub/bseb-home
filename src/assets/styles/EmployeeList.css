@@ -1,0 +1,13 @@
+.employee-list h4 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+.table .btn {
+  font-size: 0.85rem;
+}

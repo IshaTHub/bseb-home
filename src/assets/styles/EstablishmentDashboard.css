@@ -1,0 +1,72 @@
+.establishment-dashboard {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.establishment-dashboard h4 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  color: #2c3e50;
+}
+
+.table thead th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  font-size: 14.5px;
+  color: #333;
+  border-bottom: 1px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.table tbody td {
+  font-size: 14px;
+  vertical-align: middle;
+  padding: 10px 12px;
+}
+
+.table .badge {
+  font-size: 13px;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.file-link {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+
+.table-responsive {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+}
+
+.table tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.badge-warning {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.badge-success {
+  background-color: #28a745;
+}

@@ -1,0 +1,23 @@
+.vendor-profile h4 {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+.profile-card {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  background-color: #fff;
+}
+
+.profile-image {
+  width: 100px;
+  height: 100px;
+  overflow: hidden;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

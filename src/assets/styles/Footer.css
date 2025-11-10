@@ -1,0 +1,133 @@
+/* -------------------------
+   IFMS Portal Footer Styles
+   Premium, Accessible, Responsive
+-------------------------- */
+
+/* Root Variables for easy theming */
+:root {
+  --footer-bg-light: #fafcff;
+  --footer-bg-dark: #1f1f1f;
+  --footer-border-light: #e3eef5;
+  --footer-border-dark: #333333;
+  --footer-color-light: #6c757d;
+  --footer-color-dark: #bbb;
+  --footer-link: #17a29a;
+  --footer-link-hover: #12897a;
+  --footer-link-dark: #7adfd3;
+  --footer-link-dark-hover: #43e6bb;
+}
+
+/* Footer base */
+footer {
+  background: var(--footer-bg-light);
+  border-top: 1px solid var(--footer-border-light);
+  color: var(--footer-color-light);
+  padding: 1.1rem 0 1.05rem 0;
+  font-size: 1.01em;
+  text-align: center;
+  letter-spacing: 0.015em;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s,
+    border-color 0.3s;
+  z-index: 15;
+}
+
+footer .text-muted {
+  color: var(--footer-color-light);
+  font-size: 0.98em;
+}
+
+footer a {
+  color: var(--footer-link);
+  text-decoration: none;
+  transition: color 0.19s;
+}
+footer a:hover, footer a:focus {
+  color: var(--footer-link-hover);
+  text-decoration: underline;
+}
+
+/* Divider line for premium feel (optional) */
+.footer-divider {
+  margin: 0.45rem auto;
+  border: none;
+  border-top: 1px dashed #dedede;
+  width: 84px;
+}
+
+/* Responsive: icons, divider */
+footer .footer-logo {
+  height: 24px;
+  border-radius: 3px;
+  margin-right: 12px;
+  vertical-align: middle;
+}
+
+/* Mobile: larger tap targets, stacked layout if needed */
+@media (max-width: 575.98px) {
+  footer .text-muted,
+  footer a {
+    font-size: 1em;
+  }
+  footer .footer-divider {
+    margin: 0.25rem auto;
+    width: 48px;
+  }
+}
+
+/* --- Dark mode (automatic, system-based) --- */
+@media (prefers-color-scheme: dark) {
+  footer {
+    background-color: var(--footer-bg-dark) !important;
+    border-top: 1px solid var(--footer-border-dark) !important;
+    color: var(--footer-color-dark) !important;
+  }
+  footer .text-muted {
+    color: var(--footer-color-dark) !important;
+  }
+  footer a {
+    color: var(--footer-link-dark) !important;
+    text-decoration: underline;
+  }
+  footer a:hover, footer a:focus {
+    color: var(--footer-link-dark-hover) !important;
+  }
+  .footer-divider {
+    border-top: 1px dashed var(--footer-border-dark);
+  }
+}
+
+.footer-link {
+          position: relative;
+          transition: color 0.25s ease;
+          text-decoration: none;
+          font-weight: 500;
+        }
+        .footer-link::after {
+          content: '';
+          position: absolute;
+          width: 0;
+          height: 2px;
+          bottom: -2px;
+          left: 50%;
+          background-color: #20c997;
+          transition: width 0.3s ease, left 0.3s ease;
+          border-radius: 1px;
+        }
+        .footer-link:hover,
+        .footer-link:focus {
+          color: #20c997;
+          outline: none;
+        }
+        .footer-link:hover::after,
+        .footer-link:focus::after {
+          width: 100%;
+          left: 0;
+        }
+        @media (max-width: 575.98px) {
+          footer .d-flex.flex-column.flex-md-row {
+            flex-direction: column !important;
+            gap: 0.5rem !important;
+          }
+        }

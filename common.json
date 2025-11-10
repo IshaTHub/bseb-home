@@ -1,0 +1,438 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "userId": "USR001",
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "admin",
+      "name": "Admin User",
+      "department": "Administration",
+      "deptId": "DEPT001"
+    },
+    {
+      "id": 2,
+      "userId": "USR002",
+      "email": "employee@test.com",
+      "password": "employee123",
+      "role": "employee",
+      "name": "John Employee",
+      "department": "Operations",
+      "deptId": "DEPT002"
+    },
+    {
+      "id": 3,
+      "userId": "USR003",
+      "email": "vendor@test.com",
+      "password": "vendor123",
+      "role": "vendor",
+      "name": "ABC Vendor",
+      "department": "External",
+      "deptId": "DEPT003"
+    },
+    {
+      "id": 4,
+      "userId": "USR004",
+      "email": "finance@test.com",
+      "password": "finance123",
+      "role": "finance",
+      "name": "Finance Officer",
+      "department": "Finance",
+      "deptId": "DEPT004"
+    },
+    {
+      "id": 5,
+      "userId": "USR005",
+      "email": "auditor@test.com",
+      "password": "auditor123",
+      "role": "auditor",
+      "name": "Audit Manager",
+      "department": "Audit",
+      "deptId": "DEPT005"
+    },
+    {
+      "id": 6,
+      "userId": "USR006",
+      "email": "aggregator@test.com",
+      "password": "aggregator123",
+      "role": "aggregator",
+      "name": "Data Aggregator",
+      "department": "Analytics",
+      "deptId": "DEPT006"
+    },
+    {
+      "id": 7,
+      "userId": "USR007",
+      "email": "concern@test.com",
+      "password": "concern123",
+      "role": "concern",
+      "name": "Concern Officer",
+      "department": "Verification",
+      "deptId": "DEPT007"
+    },
+    {
+      "id": 8,
+      "userId": "USR008",
+      "email": "inventory@test.com",
+      "password": "inventory123",
+      "role": "inventory",
+      "name": "Inventory Manager",
+      "department": "Stores",
+      "deptId": "DEPT008"
+    },
+    {
+      "id": 9,
+      "userId": "USR009",
+      "email": "institution@test.com",
+      "password": "institution123",
+      "role": "institution",
+      "name": "ABC Institute",
+      "department": "Education",
+      "deptId": "DEPT009"
+    },
+    {
+      "id": 10,
+      "userId": "USR010",
+      "email": "establishment@test.com",
+      "password": "establishment123",
+      "role": "establishment",
+      "name": "Establishment Officer",
+      "department": "HR",
+      "deptId": "DEPT010"
+    }
+  ],
+
+  "funds": [
+    {
+      "id": 1,
+      "fundId": "FUND-001",
+      "status": "Completed",
+      "disbursed": 2500000,
+      "remarks": "Q1 Grant disbursement"
+    },
+    {
+      "id": 2,
+      "fundId": "FUND-002",
+      "status": "Pending",
+      "disbursed": 0,
+      "remarks": "Awaiting approval"
+    },
+    {
+      "id": 3,
+      "fundId": "FUND-003",
+      "status": "Rejected",
+      "disbursed": 0,
+      "remarks": "Insufficient documentation"
+    },
+    {
+      "id": 4,
+      "fundId": "FUND-004",
+      "status": "Completed",
+      "disbursed": 4800000,
+      "remarks": "Final settlement of FY"
+    },
+    {
+      "id": "F005",
+      "fundId": "FUND-2024-005",
+      "amount": 4200000,
+      "disbursed": 0,
+      "status": "Pending",
+      "scheme": "Library Grant",
+      "institution": "City College",
+      "sanctionDate": "2024-02-28",
+      "deptId": "DEPT002"
+    }
+  ],
+
+  "disbursements": [
+    {
+      "id": 1,
+      "fundId": "FUND-001",
+      "amount": 1500000,
+      "mode": "NEFT",
+      "date": "2025-11-05",
+      "remarks": "Initial disbursement"
+    },
+    {
+      "id": 2,
+      "fundId": "FUND-004",
+      "amount": 4800000,
+      "mode": "RTGS",
+      "date": "2025-11-08",
+      "remarks": "Project completion release"
+    },
+    {
+      "id": 3,
+      "fundId": "FUND-002",
+      "amount": 0,
+      "mode": "Pending",
+      "date": "2025-11-10",
+      "remarks": "Awaiting admin approval"
+    },
+    {
+      "id": "D004",
+      "fundId": "FUND-2024-003",
+      "amount": 3750000,
+      "mode": "RTGS",
+      "date": "2024-01-25",
+      "remarks": "Part 1 disbursement",
+      "beneficiary": "Tech University",
+      "status": "Completed"
+    }
+  ],
+
+  "reconciliation": [
+    {
+      "id": 1,
+      "fundId": "FUND-001",
+      "erpAmount": 1500000,
+      "tallyAmount": 1500000,
+      "status": "Matched"
+    },
+    {
+      "id": 2,
+      "fundId": "FUND-002",
+      "erpAmount": 2000000,
+      "tallyAmount": 1800000,
+      "status": "Mismatch"
+    },
+    {
+      "id": 3,
+      "fundId": "FUND-003",
+      "erpAmount": 1000000,
+      "tallyAmount": 900000,
+      "status": "Mismatch"
+    }
+  ],
+
+  "cfmsPayments": {
+    "matched": 85,
+    "pendingBatches": 3,
+    "successRate": 94.5,
+    "totalTransactions": 120,
+    "lastUpdated": "2024-03-18T10:30:00Z"
+  },
+
+  "requests": [
+    {
+      "id": 1,
+      "name": "Ravi Sharma",
+      "type": "Advance",
+      "amount": 50000,
+      "status": "Approved",
+      "submitted_on": "2025-11-06"
+    },
+    {
+      "id": 2,
+      "name": "Priya Verma",
+      "type": "Claim",
+      "amount": 25000,
+      "status": "Pending",
+      "submitted_on": "2025-11-07"
+    },
+    {
+      "id": 3,
+      "name": "Ankit Singh",
+      "type": "Advance",
+      "amount": 75000,
+      "status": "Rejected",
+      "submitted_on": "2025-11-08"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Rao",
+      "type": "Claim",
+      "amount": 32000,
+      "status": "Approved",
+      "submitted_on": "2025-11-09"
+    },
+    {
+      "id": 5,
+      "name": "Vikas Mehta",
+      "type": "Advance",
+      "amount": 45000,
+      "status": "Pending",
+      "submitted_on": "2025-11-10"
+    }
+  ],
+
+  "auditLogs": [
+    {
+      "id": "audit-1762776596188",
+      "action": "Dashboard Viewed",
+      "by": "Admin",
+      "date": "2025-11-10T12:09:56.188Z",
+      "remarks": "Admin dashboard loaded successfully"
+    },
+    {
+      "id": "audit-1762776596209",
+      "action": "Dashboard Viewed",
+      "by": "Admin",
+      "date": "2025-11-10T12:09:56.209Z",
+      "remarks": "Admin dashboard loaded successfully"
+    }
+  ],
+
+  "grants": [
+    {
+      "id": "GR001",
+      "grantId": "GRANT-2024-001",
+      "institution": "ABC Institute",
+      "scheme": "Education Grant",
+      "amount": 5000000,
+      "status": "Active",
+      "startDate": "2024-01-15",
+      "endDate": "2024-12-31",
+      "utilizationPercent": 75
+    },
+    {
+      "id": "GR002",
+      "grantId": "GRANT-2024-002",
+      "institution": "Tech University",
+      "scheme": "Research Grant",
+      "amount": 7500000,
+      "status": "Completed",
+      "startDate": "2024-01-10",
+      "endDate": "2024-03-10",
+      "utilizationPercent": 100
+    }
+  ],
+
+  "vendors": [
+    {
+      "id": "V001",
+      "vendorId": "VEN-001",
+      "name": "ABC Vendor",
+      "email": "vendor@test.com",
+      "phone": "9876543210",
+      "category": "Supplies",
+      "registrationDate": "2023-12-01",
+      "status": "Active",
+      "totalInvoices": 15,
+      "pendingAmount": 150000
+    },
+    {
+      "id": "V002",
+      "vendorId": "VEN-002",
+      "name": "XYZ Supplies",
+      "email": "vendor2@test.com",
+      "phone": "9876543211",
+      "category": "Equipment",
+      "registrationDate": "2023-11-15",
+      "status": "Active",
+      "totalInvoices": 8,
+      "pendingAmount": 200000
+    }
+  ],
+
+  "employees": [
+    {
+      "id": "EMP001",
+      "employeeId": "USR002",
+      "name": "John Employee",
+      "email": "employee@test.com",
+      "phone": "9876543212",
+      "department": "Operations",
+      "deptId": "DEPT002",
+      "designation": "Manager",
+      "joinDate": "2023-06-01",
+      "status": "Active"
+    },
+    {
+      "id": "EMP002",
+      "employeeId": "USR011",
+      "name": "Jane Doe",
+      "email": "jane@test.com",
+      "phone": "9876543213",
+      "department": "Projects",
+      "deptId": "DEPT003",
+      "designation": "Team Lead",
+      "joinDate": "2023-08-15",
+      "status": "Active"
+    }
+  ],
+
+  "institutions": [
+    {
+      "id": "INST001",
+      "institutionId": "INST-001",
+      "name": "ABC Institute",
+      "email": "institution@test.com",
+      "phone": "9876543214",
+      "address": "123 Education Street",
+      "type": "College",
+      "registrationDate": "2023-01-01",
+      "status": "Active",
+      "totalGrants": 3,
+      "totalAmount": 15000000
+    },
+    {
+      "id": "INST002",
+      "institutionId": "INST-002",
+      "name": "Tech University",
+      "email": "tech@test.com",
+      "phone": "9876543215",
+      "address": "456 Research Avenue",
+      "type": "University",
+      "registrationDate": "2022-06-01",
+      "status": "Active",
+      "totalGrants": 5,
+      "totalAmount": 25000000
+    }
+  ],
+
+  "orders": [
+    {
+      "id": "ORD001",
+      "orderId": "ORDER-2024-001",
+      "employeeId": "USR002",
+      "employeeName": "John Employee",
+      "type": "Purchase Order",
+      "amount": 125000,
+      "status": "Pending",
+      "date": "2024-03-15",
+      "items": "Office furniture",
+      "vendor": "ABC Vendor"
+    },
+    {
+      "id": "ORD002",
+      "orderId": "ORDER-2024-002",
+      "employeeId": "USR011",
+      "employeeName": "Jane Doe",
+      "type": "Service Order",
+      "amount": 85000,
+      "status": "Approved",
+      "date": "2024-03-12",
+      "items": "IT maintenance",
+      "vendor": "Tech Services"
+    }
+  ],
+
+  "invoices": [
+    {
+      "id": "INV001",
+      "invoiceId": "INV-2024-001",
+      "vendorId": "VEN-001",
+      "vendorName": "ABC Vendor",
+      "amount": 150000,
+      "date": "2024-03-14",
+      "dueDate": "2024-04-14",
+      "status": "Pending",
+      "items": "Office supplies",
+      "taxAmount": 27000
+    },
+    {
+      "id": "INV002",
+      "invoiceId": "INV-2024-002",
+      "vendorId": "VEN-002",
+      "vendorName": "XYZ Supplies",
+      "amount": 200000,
+      "date": "2024-03-05",
+      "dueDate": "2024-04-05",
+      "status": "Rejected",
+      "items": "Equipment purchase",
+      "taxAmount": 36000,
+      "rejectionReason": "Incomplete documentation"
+    }
+  ]
+}

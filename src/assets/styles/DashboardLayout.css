@@ -1,0 +1,84 @@
+/* DashboardLayout.css */
+
+/* Global rules */
+html, body {
+  height: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9fb;
+}
+
+/* Wrapper Layout */
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Topbar + Body Layout */
+.dashboard-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: var(--sidebar-bg, #fff);
+  overflow-y: auto;
+  border-right: 1px solid #dee2e6;
+  transition: width 0.3s ease;
+  z-index: 1;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* Mobile Sidebar */
+@media (max-width: 768px) {
+  .sidebar {
+    position: absolute;
+    height: 100vh;
+    left: -260px;
+    z-index: 1050;
+    transition: left 0.3s ease;
+  }
+
+  .sidebar.mobile-visible {
+    left: 0;
+  }
+}
+
+/* Main Content */
+.dashboard-content {
+  flex-grow: 1;
+  overflow-y: auto;
+  background-color: #f8f9fa;
+  padding: 1rem;
+  margin-top: 56px; /* Topbar height */
+  z-index: 0;
+  transition: margin 0.3s ease;
+}
+
+.dashboard-wrapper {
+  min-height: 100vh;
+  background-color: #f9f9fb;
+}
+
+
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.content-section {
+  height: calc(100vh - 64px); /* Adjust if Topbar height changes */
+  overflow-y: auto;
+  padding-bottom: 2rem;
+}
